@@ -90,57 +90,6 @@ Procedural Robot Animation
 Visual Feedback
 ```
 
-## Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/Gesture-Mech.git
-cd Gesture-Mech
-```
-
-### 2. Create a Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### 3. Activate the Environment
-
-For Windows Git Bash:
-
-```bash
-source venv/Scripts/activate
-```
-
-### 4. Install Dependencies
-
-```bash
-pip install opencv-python mediapipe numpy
-```
-
-## Running the Project
-
-**Webcam Mode:**
-
-```bash
-python gesture_mech.py
-```
-
-**Demo Mode (without webcam):**
-
-```bash
-python gesture_mech.py --demo
-```
-
-**Save a Demo Screenshot:**
-
-```bash
-python gesture_mech.py --demo --snap demo.png
-```
-
-Replace `gesture_mech.py` with your actual Python filename if different.
-
 ## Keyboard Controls
 
 | Key | Action |
