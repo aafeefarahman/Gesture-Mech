@@ -1,4 +1,4 @@
-# Gesture Mech — Gesture-Based Robotic Control System
+<img width="1600" height="360" alt="WhatsApp Image 2026-12-21 at 2 13 56 PM" src="https://github.com/user-attachments/assets/ee9469cb-2c85-435a-9a60-c7a480fe9d80" />
 
 A computer vision and robotics experiment that transforms **hand and finger gestures into real-time robotic actions**.
 
