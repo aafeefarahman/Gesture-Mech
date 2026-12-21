@@ -199,8 +199,3 @@ A hardware extension could connect gesture recognition to physical robot command
 - Closed-loop visual feedback.
 - Gesture-based robotic arm control.
 
-## Safety
-
-This project is intended for educational, experimental, and research purposes.
-
-Any future physical deployment should include independent safety controls, hardware movement limits, emergency stops, controlled testing, and human supervision.
