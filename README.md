@@ -165,19 +165,6 @@ The application also features a futuristic HUD displaying:
 - Automatic and manual mode status.
 - Animated terminal and scanning effects.
 
-## Physical Robot Integration
-
-The current implementation is limited to an on-screen simulation. Future hardware integration could use:
-
-- Arduino
-- Raspberry Pi
-- ESP32
-- Servo motors
-- Robotic arms
-- Humanoid robot platforms
-
-A hardware extension could connect gesture recognition to physical robot commands through a dedicated control layer.
-
 ## Limitations
 
 - Uses heuristic, rule-based gesture recognition.
