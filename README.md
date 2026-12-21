@@ -120,18 +120,13 @@ The application also features a futuristic HUD displaying:
 - Currently supports one-hand tracking.
 - Gesture meanings are predefined.
 - Robot actions are simulated on screen.
-- Automatic mode uses predefined behaviors.
-- No general-purpose AI planner or physical robot integration is implemented.
 
 ## Future Enhancements
 
 - Physical robotic hardware integration.
 - Two-hand gesture recognition.
-- Natural-language robot commands.
 - LLM-based planning and decision-making.
 - Custom gesture learning.
 - Reinforcement learning for robot behaviors.
 - Real-time robot telemetry.
-- Closed-loop visual feedback.
-- Gesture-based robotic arm control.
 
